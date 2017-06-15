@@ -1,21 +1,26 @@
 Welcome to Introduction to p5.js! In this tutorial, you will learn the basics of P5 and create some cool pet projects.
 
-Prerequisites:
+## Prerequisites:
 Familiarity with JavaScript and HTML 
 
-Topics:
-What is p5.js and what is it for?
-p5 Canvas
-Basic Shapes
-Colors theory, fill and stroke
-Animations
-Useful mathematical functions for animation
-Vectors
+## Topics:
+* What is p5.js and what is it for?
+* p5 Canvas
+* Two important functions: setup() and draw()
+* Basic Shapes
+* Colors theory, fill and stroke
+* Animations
+* Useful mathematical functions for animation
+* Vectors
 
-What is p5.js and what is it for?
+***
+
+### What is p5.js and what is it for?
 p5.js is a JavaScript library that provides a set of tools that make it very easy to create interactive animations using little code. It does all the hard (and boring) work of rendering graphics on one's screen and allows one to focus on the creative aspect of their work. For example, if you want to draw a circle on a screen, you simply have to provide the center and radius of the circle. You need not worry about how to 'draw' it on the screen. p5.js will take care of it.
 
-p5 Canvas
+***
+
+### p5 Canvas
 Canvas is the container that contains all the objects one draws on screen. One can actually find many analogies between a painter's canvas and p5 canvas. Just like an actual canvas, a p5 canvas has 
 * a width and a height &
 * background color
@@ -24,10 +29,50 @@ Before you draw anything, you need to create a canvas. A canvas with width 800 a
 ```
 createCanvas(800, 600);
 ```
+But where do we write this command? This takes us to the next step: learning about setup() and draw() functions
+
+***
+
+### Two important functions: setup() and draw()
+Before you continue, make sure you have downloaded the p5 folder. Open the folder and go to p5/empty-example/ folder. Open sketch.js file. You will find two functions which are currently empty: setup() and draw()
+
+#### setup() function
+```setup()``` function is called **once** every time the HTML web page is loaded or refreshed. In this function, you can put anything that needs to be set once. For example, you need to draw a canvas only once. Hence, it is in this function that you will put the code for creating canvas:
+```
+createCanvas(800, 600);
+```
+
+Type in the above line of code inside ```setup()``` function and open ```index.html``` in a browser. Do you see anything? You probably just get a white screen. This is because the canvas you created has the same background color as the rest of your HTML page. You can change the background color of the canvas *after* creating the canvas:
+```
+function setup() {
+    createCanvas(800, 600);
+    background(0);
+}
+```
+
+Reopen the HTML page and now you should see a black canvas. How is ```background(0)``` related to black color? We will talk about it in the next section.
+
+#### draw() function
+ ```draw()``` function is called **sixty times per second** non-stop. As you may have guessed, this function can be used to draw things that move in time. In other words, all the animation related code is put inside this function. We will return to this function in a later section.
+
+***
+
+### Colors theory, fill and stroke
+
+***
+
+### Basic Shapes
+
+***
+
+### Animations
 
 
-Basic Shapes
-Colors theory, fill and stroke
-Animations
-Useful mathematical functions for animation
-Vectors
+***
+
+### Useful mathematical functions for animation
+
+
+***
+
+### Vectors
