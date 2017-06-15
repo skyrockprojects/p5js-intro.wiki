@@ -58,6 +58,17 @@ Reopen the HTML page and now you should see a black canvas. How is ```background
 ***
 
 ### Colors theory, fill and stroke
+Let's get back to the question of how did ```background(0)``` translate into black background.
+
+If you provide a single value to ```background``` function, it is mapped to a shade of gray (including black and white). A value of 0 corresponds to black and 255 to white. Any value in between corresponds to a shade of gray depending on how close the value is to 0 or 255. Try out providing different values to ```background()``` inside the ```setup()``` function and see how it works.
+
+What if we want a more colorful background? Every color you see on a digital screen is composed of three components - red, green and blue (often abbreviated as RGB). Each component can have a value between 0 and 255. Different combination of R,G and B give different colors. To create a background something other than gray, you need to pass three values to the ```background()``` function, corresponding to values of red, green and blue components. You can create a red background by:
+
+```
+background(255,0,0)
+```
+
+You can play with different values of R,G and B and see how they work.
 
 ***
 
