@@ -73,6 +73,23 @@ You can play with different values of R,G and B and see how they work.
 ***
 
 ### Basic Shapes
+Now that we have learnt how to draw a canvas and how to give it any color that we want, let's start drawing new shapes on the canvas. 
+
+#### Point
+The simplest shape that we can draw is a *point* on the canvas. We can draw a point using a ```point()``` function. A point function takes two parameters - the x and y co-ordinates on the canvas. Let's create a canvas of size 300 X 300 and create a point at (100,200):
+
+```
+function setup() {
+    createCanvas(300, 300);
+    background(240);
+    
+    point(100,200);
+}
+```
+
+Open the ```index.html``` file and you must see a tiny point at (100,200) as shown below:
+![](/Users/sisovina/Desktop/Screen Shot 2017-06-15 at 6.19.31 PM.png)
+
 
 ***
 
