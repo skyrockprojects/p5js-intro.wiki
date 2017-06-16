@@ -8,7 +8,7 @@ Familiarity with JavaScript and HTML
 * p5 Canvas
 * Two important functions: setup() and draw()
 * Basic Shapes
-* Colors theory, fill and stroke
+* Color theory, fill and stroke
 * Animations
 * Useful mathematical functions for animation
 * Vectors
@@ -57,7 +57,7 @@ Reopen the HTML page and now you should see a black canvas. How is ```background
 
 ***
 
-### Colors theory, fill and stroke
+### Color theory, fill and stroke
 Let's get back to the question of how did ```background(0)``` translate into black background.
 
 If you provide a single value to ```background``` function, it is mapped to a shade of gray (including black and white). A value of 0 corresponds to black and 255 to white. Any value in between corresponds to a shade of gray depending on how close the value is to 0 or 255. Try out providing different values to ```background()``` inside the ```setup()``` function and see how it works.
@@ -119,7 +119,7 @@ function setup() {
 Open ```index.html``` again and you should see a rectangle with black outline and white background. It is that simple to create a new shape.
 
 #### Ellipse
-You can draw an ellipse by using the ```ellipse()``` function. Four parameters are required to be passed to the function: x-coordinate of top-left point, y-coordinate of top-left point, length of x-axis and length of y-axis. Let's draw a rectangle with top-left point at (20) and with dimensions (200,40):
+You can draw an ellipse by using the ```ellipse()``` function. Four parameters are required to be passed to the function: x-coordinate of top-left point, y-coordinate of top-left point, length of x-axis and length of y-axis. Let's draw an ellipse with top-left point at (20) and with dimensions (200,40):
 
 ```
 function setup() {
@@ -135,9 +135,51 @@ Open ```index.html``` again and you should see a rectangle and an ellipse with b
 
 Question: What happens if the newly drawn ellipse happens to overlap with the rectangle that was drawn earlier? Try to change the parameters of ```ellipse()``` function above so as to make it overlap with the rectangle and see what happens.
 
+### Line
+You can draw a line by using the ```line()``` function. Four parameters are required to be passed to the function: x-coordinate of starting point, y-coordinate of starting point, x-coordinate of end point and y-coordinate of end point. Let's draw a line with starting point as (20, 50) and end point as (100, 250):
+
+```
+function setup() {
+    createCanvas(300, 300);
+    background(240);
+    
+    rect(100,150,100,50);
+    ellipse(100,20,200,40);
+    line(20, 50, 100, 250);
+}
+```
+
 ***
 
 ### ```stroke``` and ```fill```
+In the last section, we learnt how to create basic shapes. But all of them have white background and black border. Wouldn't it be nice if we could make them more colorful? p5.js provides two functions that can be used to control that border color as well as background color (also known as fill color) of any shape: ```stroke()``` and ```fill()```. Just like ```background()``` function, both these functions accept either one or three parameters corresponding to grayscale and RGB values. Any shape drawn **after** setting border or fill color will use the colors mentioned for drawing out shapes. 
+
+To see how it works, we will make a few changes to the shapes we just drew:
+* Change the canvas background to black
+* Change the rectangle border color to white
+* Change the rectangle fill color to gray
+* Change the ellipse fill color to red
+* Draw the line using green color
+
+Below is the code:
+```
+function setup() {
+    createCanvas(300, 300);
+    background(0);
+    
+    stroke(255);
+    fill(100);
+    rect(100,150,100,50);
+    
+    fill(255,0,0);
+    ellipse(100,20,200,40);
+    
+    stroke(0,255,0);
+    line(20, 50, 100, 250);
+}
+```
+
+Notice how the border color of ellipse also turns out to be white. 
 
 ***
 
