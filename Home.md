@@ -87,9 +87,57 @@ function setup() {
 }
 ```
 
-Open the ```index.html``` file and you must see a tiny point at (100,200) as shown below:
-![](/Users/sisovina/Desktop/Screen Shot 2017-06-15 at 6.19.31 PM.png)
+Open the ```index.html``` file and you must see a tiny point at (100,200). Please note that the top left point of the canvas is considered the origin. The x-coordinate increases as you move to the right and y-coordinate increases as you move to the bottom.
 
+Let's plot many points on the canvas and see how it works:
+
+```
+function setup() {
+    createCanvas(300, 300);
+    background(240);
+    
+    for (var i = 10; i < 200; i++){
+        point(i,i);
+    }
+}
+```
+
+The points are all lined in a straight line. 
+
+#### Rectangle
+You can draw a rectangle by using the ```rect()``` function. Four parameters are required to be passed to the function: x-coordinate of top-left point, y-coordinate of top-left point, width and height of the rectangle. Let's draw a rectangle with top-left point at (100,150) and with dimensions (100,50):
+
+```
+function setup() {
+    createCanvas(300, 300);
+    background(240);
+    
+    rect(100,150,100,50);
+}
+```
+
+Open ```index.html``` again and you should see a rectangle with black outline and white background. It is that simple to create a new shape.
+
+#### Ellipse
+You can draw an ellipse by using the ```ellipse()``` function. Four parameters are required to be passed to the function: x-coordinate of top-left point, y-coordinate of top-left point, length of x-axis and length of y-axis. Let's draw a rectangle with top-left point at (20) and with dimensions (200,40):
+
+```
+function setup() {
+    createCanvas(300, 300);
+    background(240);
+    
+    rect(100,150,100,50);
+    ellipse(100,20,200,40);
+}
+```
+
+Open ```index.html``` again and you should see a rectangle and an ellipse with black outline and white background. It is that simple to create a new shape.
+
+Question: What happens if the newly drawn ellipse happens to overlap with the rectangle that was drawn earlier? Try to change the parameters of ```ellipse()``` function above so as to make it overlap with the rectangle and see what happens.
+
+***
+
+### ```stroke``` and ```fill```
 
 ***
 
