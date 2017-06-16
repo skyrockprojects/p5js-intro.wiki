@@ -8,7 +8,7 @@ Familiarity with JavaScript and HTML
 * p5 Canvas
 * Two important functions: setup() and draw()
 * Basic Shapes
-* Color theory, fill and stroke
+* Basic Color theory
 * Animations
 * Useful mathematical functions for animation
 * Vectors
@@ -57,7 +57,7 @@ Reopen the HTML page and now you should see a black canvas. How is ```background
 
 ***
 
-### Color theory, fill and stroke
+### Basic Color theory
 Let's get back to the question of how did ```background(0)``` translate into black background.
 
 If you provide a single value to ```background``` function, it is mapped to a shade of gray (including black and white). A value of 0 corresponds to black and 255 to white. Any value in between corresponds to a shade of gray depending on how close the value is to 0 or 255. Try out providing different values to ```background()``` inside the ```setup()``` function and see how it works.
