@@ -10,7 +10,6 @@ Familiarity with JavaScript and HTML
 * Basic Shapes
 * Basic Color theory
 * Animations
-* Useful mathematical functions for animation
 * Vectors
 
 ***
@@ -184,13 +183,97 @@ Notice how the border color of ellipse also turns out to be white.
 ***
 
 ### Animations
+We learnt how to draw shapes and use colors. But how do we animate whatever we just drew? Let's take a look at the ```draw()``` function now. We are going to define a variable called ```radius``` and increment it by one inside the function draw. We will then draw a circle with radius equal to the value of ```radius```. This is what the entire file looks like:
+
+```
+var radius;
+
+function setup() {
+    createCanvas(300, 300);
+    radius = 0;
+}
 
 
-***
+function draw() {
+    radius++;
+    fill(0);
+    ellipse(150, 150, radius);
+}
+```
+Voila! We have a circle expanding in size continuously. It is that simple to animate objects. So what exactly is happening?
 
-### Useful mathematical functions for animation
+Note that you just incremented ```radius``` only once inside the draw function. You might have guessed already - ```draw()``` function is called repeatedly at a rate called *frameRate* and everything inside the function is implemented repeatedly. 
 
+Let's get a bit more creative with animation here. We will build a series of expanding circles with background colors alternating between black and white:
+
+```
+var radius;
+
+function setup() {
+    createCanvas(600, 600);
+    radius = 0;
+    frameRate(30);
+}
+
+
+function draw() {
+    clear();
+    radius += 0.5;
+    fill((radius % 20) * 255);
+    var i = radius;
+    if(radius % 20 != 0){
+      while(i > 5){
+        i -= 20;
+        ellipse(300, 300, i, i);
+      }
+    }
+}
+```
 
 ***
 
 ### Vectors
+In this last section, we will learn how to use vectors. Vectors can make calculations much easier and much more elegant. This section assumes that you are familiar with vectors and basic vector arithmetic.
+
+You can create a vector by using the function ```createVector()```. It takes two or three arguments depending on the number of dimensions you are working on. In this section, we will work with two dimensional vectors only. 
+
+You can also get a dot product of two vectors ```u``` and ```v``` using the function ```dot()``` in the following manner:
+
+```
+var dotProduct = u.dot(v);
+```
+
+Let's take a look at an example. In this example, we will draw two vectors which rotate at different rates. We will also draw a circle the radius of which is proportional to the absolute value of the dot product of the two vectors. Also note the usage of function ```translate()``` that we haven't covered in this tutorial. The function ```translate()``` is used if you want to change the default origin from top left corner to one of your choice.
+
+```
+var r;
+var u;
+var v;
+var theta;
+function setup() {
+    createCanvas(600, 600);
+    r = 100;
+    theta = 0;
+    frameRate(30);
+    u = createVector(0,r);
+    v = createVector(0,r);
+    fill(0);
+    stroke(0);
+}
+
+
+function draw() {
+  clear();
+  translate(300,300);
+  theta += 0.01;
+  u = createVector(r * cos(theta), r * sin(theta));
+  v = createVector(r * cos(2*theta), r * sin(2*theta));
+  clear();
+  line(0,0,u.x,u.y);
+  line(0,0,v.x,v.y);
+  var rad = pow(abs(u.dot(v)),0.5);
+  ellipse(0,0,rad,rad);
+}
+```
+
+You should see two rotating lines and a circle that changes size as the angle between the lines changes.
