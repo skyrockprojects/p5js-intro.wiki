@@ -2,6 +2,27 @@
 
 ---
 
+## Table of contents:
+* [Prerequisites](https://github.com/skyrockprojects/p5js-intro/wiki/Introduction-to-p5.js#prerequisites)
+* [Topics](https://github.com/skyrockprojects/p5js-intro/wiki/Introduction-to-p5.js#topics)
+    * [What is p5.js and what is it for?](https://github.com/skyrockprojects/p5js-intro/wiki/Introduction-to-p5.js#what-is-p5js-and-what-is-it-for)
+    * [p5 Canvas](https://github.com/skyrockprojects/p5js-intro/wiki/Introduction-to-p5.js#p5-canvas)
+    * [Two important functions: setup() and draw()](https://github.com/skyrockprojects/p5js-intro/wiki/Introduction-to-p5.js#two-important-functions-setup-and-draw)
+        * [setup() function](https://github.com/skyrockprojects/p5js-intro/wiki/Introduction-to-p5.js#setup-function)
+        * [draw() function](https://github.com/skyrockprojects/p5js-intro/wiki/Introduction-to-p5.js#draw-function)
+    * [Basic Color theory](https://github.com/skyrockprojects/p5js-intro/wiki/Introduction-to-p5.js#basic-color-theory)
+    * [Basic Shapes](https://github.com/skyrockprojects/p5js-intro/wiki/Introduction-to-p5.js#basic-color-theory)
+        * [Point](https://github.com/skyrockprojects/p5js-intro/wiki/Introduction-to-p5.js#point)
+        * [Rectangle](https://github.com/skyrockprojects/p5js-intro/wiki/Introduction-to-p5.js#rectangle)
+        * [Ellipse](https://github.com/skyrockprojects/p5js-intro/wiki/Introduction-to-p5.js#ellipse)
+        * [Line](https://github.com/skyrockprojects/p5js-intro/wiki/Introduction-to-p5.js#line)
+    * [stroke and fill](https://github.com/skyrockprojects/p5js-intro/wiki/Introduction-to-p5.js#stroke-and-fill)
+    * [Animations](https://github.com/skyrockprojects/p5js-intro/wiki/Introduction-to-p5.js#animations)
+    * [Vectors](https://github.com/skyrockprojects/p5js-intro/wiki/Introduction-to-p5.js#vectors)
+ 
+
+---
+
 Welcome to Introduction to p5.js! In this tutorial, you will learn the basics of P5 and create some cool pet projects.
 
 ## Prerequisites:
