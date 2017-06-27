@@ -1,3 +1,7 @@
+[[https://github.com/skyrockprojects/javascript-intro/blob/master/img/free_fall.png]]
+
+---
+
 Welcome to Introduction to p5.js! In this tutorial, you will learn the basics of P5 and create some cool pet projects.
 
 ## Prerequisites:
