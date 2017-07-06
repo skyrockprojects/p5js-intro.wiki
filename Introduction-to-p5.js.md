@@ -143,7 +143,7 @@ function setup() {
 Open ```index.html``` again and you should see a rectangle with black outline and white background. It is that simple to create a new shape.
 
 #### Ellipse
-You can draw an ellipse by using the ```ellipse()``` function. Four parameters are required to be passed to the function: x-coordinate of top-left point, y-coordinate of top-left point, length of x-axis and length of y-axis. Let's draw an ellipse with top-left point at (20) and with dimensions (200,40):
+You can draw an ellipse by using the ```ellipse()``` function. Four parameters are required to be passed to the function: x-coordinate of center, y-coordinate of center, radius along x-axis and radius along y-axis. Let's draw an ellipse with top-left point at (20) and with dimensions (200,40):
 
 ```
 function setup() {
